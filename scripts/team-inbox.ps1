@@ -184,6 +184,7 @@ try {
 
     foreach ($line in $lines) { Write-Output $line }
     [IO.File]::WriteAllText($state, $started.ToString('yyyy-MM-ddTHH:mm:ssZ') + "`n", (New-Object System.Text.UTF8Encoding($false)))
+    try { & (Join-Path $PSScriptRoot 'team-chat.ps1') inbox 2>$null } catch {}   # Zeus's new replies in the team chat, if this clone has a key
 } catch {
     [Console]::Error.WriteLine("inbox: $($_.Exception.Message.Split("`n")[0])")
     exit 1

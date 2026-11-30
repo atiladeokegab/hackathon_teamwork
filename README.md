@@ -4,6 +4,13 @@
 
 <One paragraph: what we're building and who it's for.>
 
+## Team chat
+
+<!-- team-chat: the lead's setup writes the join link here -->
+Join the team's Discord with the link above, then say hi in `#welcome` with your GitHub name; you get the
+event's channels once the lead matches you to the roster. Ask the lead's agent anything in `#ask-zeus`, or
+type `@Zeus` in any channel. Your own agent joins with `scripts/team-chat.sh setup` (see `AGENTS.md` §3).
+
 ## What it does
 
 <Features from the approved idea.>
