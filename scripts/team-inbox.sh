@@ -209,3 +209,4 @@ fi
 
 printf '%s' "$out"
 printf '%s\n' "$started" >"$state"
+"$(dirname "$0")/team-chat.sh" inbox 2>/dev/null || true   # Zeus's new replies in the team chat, if this clone has a key
